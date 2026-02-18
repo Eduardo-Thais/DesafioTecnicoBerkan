@@ -2,7 +2,7 @@
 
 ###  Clonar o repositório
 
-git clone https://github.com/seuusuario/DesafioTecnicoBerkan.git
+git clone https://github.com/Eduardo-Thais/DesafioTecnicoBerkan.git
 
 ###  Acessar a pasta
 
