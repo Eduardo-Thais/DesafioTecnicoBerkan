@@ -1,0 +1,6 @@
+@DesafioTecnicoBerkan_HostAddress = http://localhost:5102
+
+GET {{DesafioTecnicoBerkan_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
